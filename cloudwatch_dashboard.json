@@ -1,0 +1,28 @@
+{
+  "widgets": [
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["AWS/EC2", "CPUUtilization", "InstanceId", "i-09b2acee1c7b317d8"]
+        ],
+        "title": "EC2 CPU Utilization",
+        "region": "ap-south-1",
+        "stat": "Average",
+        "period": 300
+      }
+    },
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["CWAgent", "mem_used_percent", "InstanceId", "i-09b2acee1c7b317d8"]
+        ],
+        "title": "Memory Used %",
+        "region": "ap-south-1",
+        "stat": "Average",
+        "period": 300
+      }
+    }
+  ]
+}

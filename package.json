@@ -1,0 +1,10 @@
+{
+  "name": "codtech-task2",
+  "version": "1.0.0",
+  "description": "Node.js demo app for CodTech internship task 2 (CloudWatch Monitoring)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {}
+}
